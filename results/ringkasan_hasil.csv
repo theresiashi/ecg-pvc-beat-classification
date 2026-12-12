@@ -1,0 +1,4 @@
+model,evaluasi,accuracy,f1_pvc
+Random Forest,"CV 5-fold (latih, record 106)",,1.0
+Random Forest,Uji 30% (record 106),1.0,1.0
+Random Forest,Uji independen (record 208),0.9863911290322581,0.9865738438587768

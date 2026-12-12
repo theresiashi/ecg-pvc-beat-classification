@@ -1,0 +1,18 @@
+# Dependencies proyek klasifikasi beat ECG Normal vs PVC
+# Install dengan:  pip install -r requirements.txt
+
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+
+# Pembacaan dataset MIT-BIH dari PhysioNet
+# Dibatasi <7 karena API rdrecord/rdann/pn_dir dipakai di src/load_data.py
+wfdb>=4.1,<7
+
+# Discrete Wavelet Transform
+PyWavelets>=1.4
+
+# Untuk menjalankan notebooks/analisis_lengkap.ipynb
+jupyter>=1.0

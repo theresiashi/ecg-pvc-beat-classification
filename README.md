@@ -465,9 +465,4 @@ Lihat `requirements.txt`. Library utama: `wfdb`, `numpy`, `scipy`, `PyWavelets`,
   Circulation, 2000.
 - MIT-BIH Arrhythmia Database: https://physionet.org/content/mitdb/
 
----
 
-## Penulis
-
-Nama — NIM
-Mata Kuliah Pengolahan Sinyal Biomedis

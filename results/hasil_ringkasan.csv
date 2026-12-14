@@ -1,0 +1,4 @@
+Model,Evaluasi,Akurasi (%),F1 PVC (%),Catatan
+Logistic Regression,"5-Fold CV (latih, Record 106)",,100.0,kestabilan di dalam pasien yang sama
+Logistic Regression,Test 30% (Record 106),100.0,100.0,"data baru, tapi pasien yang sama"
+Logistic Regression,"Uji silang (Record 208, distribusi asli)",99.42,99.25,pasien yang sepenuhnya berbeda

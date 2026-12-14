@@ -1,0 +1,16 @@
+Himpunan fitur,Jumlah,CV F1 106 (%),Acc 208 (%),Precision 208 (%),Recall 208 (%),F1 208 (%)
+Campuran minimal (3),3,99.45,99.53,98.9,99.9,99.4
+Frekuensi: wavelet + STFT (11),11,97.68,99.5,98.8,99.9,99.35
+Frekuensi + ritme relatif (15),15,99.45,99.46,98.61,100.0,99.3
+Semua fitur (28),28,100.0,99.42,98.51,100.0,99.25
+Morfologi bebas skala (3),3,93.37,99.3,98.22,100.0,99.1
+STFT saja (5),5,95.49,99.26,98.12,100.0,99.05
+Wavelet saja (6),6,96.16,99.07,97.83,99.8,98.8
+Morfologi lengkap (10),10,96.54,98.76,97.15,99.7,98.41
+Semua fitur tahan antar pasien (19),19,100.0,98.76,99.18,97.58,98.37
+Morfologi + RR absolut (6),6,99.86,98.33,95.85,100.0,97.88
+Morfologi + RR ternormalisasi (6),6,100.0,96.93,99.46,92.54,95.87
+Morfologi bebas skala + ritme relatif (7),7,99.86,95.58,98.67,89.72,93.98
+Morfologi + RR ternorm. + relatif (7),7,100.0,95.46,99.32,88.81,93.77
+Ritme relatif (4),4,97.46,86.69,97.51,67.14,79.52
+Ritme absolut (2),2,99.86,66.63,53.56,100.0,69.76

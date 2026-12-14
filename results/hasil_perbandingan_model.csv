@@ -1,0 +1,5 @@
+Model,CV Acc (%),CV F1 (%),Std F1 (%)
+Logistic Regression,100.0,100.0,0.0
+"MLP (32, 16)",100.0,100.0,0.0
+Decision Tree,100.0,100.0,0.0
+Random Forest,100.0,100.0,0.0
